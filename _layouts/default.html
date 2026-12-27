@@ -13,7 +13,8 @@
   {% if site.app_id %}
   <meta name="apple-itunes-app" content="app-id={{ site.app_id }}">
   {% endif %}
-  <link rel="shortcut icon" href="{{ site.favicon | relative_url }}" type="image/x-icon">
+  <link rel="shortcut icon" href="{{ site.favicon | relative_url }}" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/apple-touch-icon-2.0.png' | relative_url }}">
 </head>
 
 {{ content }}
